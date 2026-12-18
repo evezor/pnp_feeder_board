@@ -1,0 +1,18 @@
+# KiCad's leftovers: never part of the design
+*-backups/
+backups/
+rescue-backup/
+_autosave-*
+*.lck
+*.bak
+*-bak
+~*
+.~*
+_saved_*
+fp-info-cache
+*.kicad_prl
+*-cache.lib.bak
+
+__pycache__/
+.DS_Store
+Thumbs.db
